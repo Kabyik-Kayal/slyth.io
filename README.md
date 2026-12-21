@@ -2,7 +2,7 @@
 
 A high-performance, feature-complete web arena built with pure HTML5 Canvas, Web Audio API, and modern ES6 JavaScript.
 
-🌐 **Play Live**: [https://slyth.kabyik.dev](https://slyth.kabyik.dev)
+🌐 **Play Live**: [https://slyth.kabyik.in](https://slyth.kabyik.in)
 
 ⚡ **Zero Runtime Network Usage**: Runs 100% client-side inside the player's browser. Once the initial bundle loads, **there is zero internet usage**—even if your network drops or disconnects mid-game, gameplay continues smoothly with zero latency, zero packet loss, and zero background network calls. Equipped with a Service Worker for offline load resilience.
 
@@ -11,7 +11,7 @@ A high-performance, feature-complete web arena built with pure HTML5 Canvas, Web
 ## 🎮 How to Play
 
 ### 1. Instant Online Play
-Navigate to **[https://slyth.kabyik.dev](https://slyth.kabyik.dev)** in any modern desktop or mobile browser.
+Navigate to **[https://slyth.kabyik.in](https://slyth.kabyik.in)** in any modern desktop or mobile browser.
 
 ### 2. Local / Development Launch
 You can also launch locally without external servers:
